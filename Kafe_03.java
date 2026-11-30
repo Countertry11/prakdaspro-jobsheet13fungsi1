@@ -1,20 +1,8 @@
 package Jobsheet12;
 
-import java.util.Scanner;
-
 public class Kafe_03 {
 
-    public static void Menu(String namaPelanggan, boolean isMember, int jamKunjung) {
-        System.out.println("Selamat datang, " + namaPelanggan + "!");
-
-        if (isMember) {
-            System.out.println("Anda adalah member, dapatkan diskon 10% untuk setiap pembelian!");
-        }
-
-        if (jamKunjung >= 14 && jamKunjung <= 16) {
-            System.out.println("Happy Hour! Diskon 20% untuk semua minuman");
-        }
-
+    public static void Menu() {
         System.out.println("===== MENU RESTO KAFE =====");
         System.out.println("1. Kopi Hitam - Rp 15,000");
         System.out.println("2. Cappuccino - Rp 20,000");
@@ -27,20 +15,6 @@ public class Kafe_03 {
     }
 
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-
-        System.out.print("Masukkan nama pelanggan: ");
-        String nama = sc.nextLine();
-
-        System.out.print("Apakah member? (y/n): ");
-        String jawab = sc.nextLine();
-        boolean member = jawab.equalsIgnoreCase("y");
-
-        System.out.print("Masukkan jam kunjung: ");
-        int jam = sc.nextInt();
-
-        Menu(nama, member, jam);
-
-        sc.close();
+        Menu();
     }
 }
